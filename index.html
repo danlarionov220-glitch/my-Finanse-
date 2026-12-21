@@ -18,8 +18,10 @@ button,input,select{font:inherit}button{cursor:pointer}.app{max-width:760px;marg
 
 /* PRIDE EDITION — luminous rainbow backdrop + premium blue glass */
 :root{color-scheme:dark;--bg:#081225;--panel:rgba(13,29,55,.78);--panel2:rgba(20,43,75,.78);--line:rgba(132,181,255,.23);--text:#f4f7ff;--muted:#a9b9d4;--green:#8ce8c0;--red:#ff9bad;--gold:#ffd88a;--blue:#8abaff;--glass:rgba(19,42,77,.68)}
-body{background:linear-gradient(135deg,rgba(7,15,33,.80),rgba(7,15,33,.76)),url('pride-rainbow.svg') center top/cover no-repeat fixed;background-color:#081225}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,rgba(95,151,255,.22),transparent 50%),linear-gradient(180deg,rgba(4,11,25,.12),rgba(4,11,25,.65))}
+body{background:#081225;position:relative}
+/* Full-page rainbow canvas: visible behind every screen and section */
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,12,28,.16),rgba(5,12,28,.28)),url('pride-rainbow.svg') center center/cover no-repeat}
+.app{position:relative;z-index:1}
 .card,.hero,.stat,.sheet,.tabs,.install{backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 14px 42px rgba(0,0,0,.20)}
 .hero{background:linear-gradient(135deg,rgba(22,62,112,.78),rgba(24,44,83,.76) 55%,rgba(34,42,91,.72));border-color:rgba(132,181,255,.34)}
 .card,.stat{background:rgba(12,31,60,.72);border-color:rgba(127,177,255,.22)}
